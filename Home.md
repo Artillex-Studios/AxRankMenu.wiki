@@ -1,1 +1,1 @@
-You can find the wiki here: https://docs.artillex-studios.com/axrankmenu.html
+## You can find the wiki here: https://docs.artillex-studios.com/axrankmenu.html
